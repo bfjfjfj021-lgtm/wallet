@@ -23,7 +23,4 @@ jobs:
       - name: Start bot
         env:
           BOT_TOKEN: ${{ secrets.BOTTOKEN1 }}
-          OWNER_ID: ${{ secrets.OWNERID1 }}
-          CHANNEL_ID: ${{ secrets. CHANNELID1}}
-          CHANNEL_URL: ${{ secrets.CHANNELURL2 }}
-        run: python main.py
+      run: python main.py
