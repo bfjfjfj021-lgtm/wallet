@@ -19,9 +19,9 @@ from telegram.ext import (
 # ===== НАСТРОЙКИ =====  
   
 BOT_TOKEN = os.getenv("9182315386:AAEoTPgz4Vb_L7kFSfEl-Db6ZijAwyIoWFA")  
-OWNER_ID = int(os.getenv("8123582030", "0"))  
-CHANNEL_ID = os.getenv("1006056589249")  
-CHANNEL_URL = os.getenv("https://t.me/pulsora2")  
+OWNER_ID = 8123582030
+CHANNEL_ID = "-1006056589249"  
+CHANNEL_URL = "https://t.me/pulsora2"  
   
 logging.basicConfig(level=logging.INFO)  
 logger = logging.getLogger(__name__)  
